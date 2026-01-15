@@ -1,0 +1,11 @@
+[Unit]
+Description=Trigger RBUS log capture every 10 seconds after boot
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=10s
+RandomizedDelaySec=2s
+AccuracySec=100ms
+
+[Install]
+WantedBy=timers.target
